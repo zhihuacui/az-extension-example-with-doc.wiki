@@ -17,12 +17,15 @@ Let's start
 Create the hosting folder
 First of all, start creating a new folder that will contain your extension source files and move into that folder:
 
+```
 cd c:\sources
 md azure-devops-extension-sample
-cd azure-devops-extension-sample        
+cd azure-devops-extension-sample
+```        
 In this directory, initialize a new NPM package manifest.
-
-npm init -y        
+```
+npm init -y
+        
 A package.json file will be created with the following content
 
 {
@@ -36,7 +39,8 @@ A package.json file will be created with the following content
   "keywords": [],
   "author": "",
   "license": "ISC"
-}        
+}
+```        
 This file is used to describe to NodeJS the dependencies of the package we are building, and the instruction to perform the build, package and publish.
 
 Now it's time to install the frameworks/libraries/tools needed by our extension project.
